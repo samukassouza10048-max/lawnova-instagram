@@ -1,0 +1,36 @@
+name: Relógio de publicação
+# Fica de plantão conferindo a fila a cada minuto e publica no horário certo.
+# Ao terminar (~5h40), dispara a si mesmo de novo. O cron abaixo é só a rede de segurança
+# para religar o relógio se a corrente quebrar.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: relogio
+  cancel-in-progress: false
+jobs:
+  plantao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Conferir a fila a cada minuto e publicar no horário
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/relogio.py
+      - name: Religar o relógio
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run relogio.yml --repo "$GITHUB_REPOSITORY" --ref main
