@@ -3,11 +3,11 @@
   "tipo": "CARROSSEL",
   "titulo": "PEC da Segurança promulgada (EC 142) — carrossel",
   "legenda": "A PEC da Segurança Pública foi promulgada hoje (3/12) e virou a Emenda Constitucional 142.\n\nO que muda, em resumo:\n• O Susp passa a constar na Constituição\n• Regras mais duras contra facções e milícias, com limites à progressão de regime e a benefícios processuais\n• Confisco de bens e responsabilização de pessoas jurídicas\n• Vítimas com direito a informação e participação no processo penal\n• No mesmo ato, uma MP criou o Ministério da Segurança Pública\n\nO próximo passo é a regulamentação, apontada como desafio para 2027.\n\nFonte: Agência Senado.\n\nAcompanhe seus processos nos tribunais e diários oficiais com o LawNova. Teste por 7 dias — link na bio.\n\n#advocacia #advocaciacriminal #direitopenal #segurancapublica #emendaconstitucional #noticiasjuridicas #processopenal #lawnova",
-  "baixar": [
-    "https://export-download.canva.com/Vy4D8/DAHcs2Vy4D8/-1/0/0001-2629500421468588743.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T035709Z&X-Amz-Expires=63236&X-Amz-Signature=0aee9a1515559cd39c6e40b21c7dc82fced3e3ba49156a4c1c3593461290dde6&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2021%3A31%3A05%20GMT",
-    "https://export-download.canva.com/cs9lI/DAHcs_cs9lI/-1/0/0001-5689696365707190277.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T140010Z&X-Amz-Expires=25987&X-Amz-Signature=c1d0172a9829efcea33e842922b8e05bf9e77a7f79ad35ac82e0c765fb5b48be&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2021%3A13%3A17%20GMT",
-    "https://export-download.canva.com/t5pt0/DAHcsyt5pt0/-1/0/0001-9042626292043403611.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T020520Z&X-Amz-Expires=68748&X-Amz-Signature=0d0ddf6bd4206d3c23d31ec1f7f38a3514cd4ec85fd7b88747fcbe4110135417&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2021%3A11%3A08%20GMT",
-    "https://export-download.canva.com/P5-M0/DAHcsyP5-M0/-1/0/0001-4095422097940501588.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T080758Z&X-Amz-Expires=45134&X-Amz-Signature=55d00faea4038c1bb8cb7a30df490b8df02415ffef591bf2f33842b1216a1287&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2020%3A40%3A12%20GMT"
-  ],
-  "aprovado": true
+  "aprovado": true,
+  "midia": [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg"
+  ]
 }
