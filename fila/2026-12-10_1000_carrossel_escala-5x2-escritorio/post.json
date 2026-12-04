@@ -11,5 +11,6 @@
     "5.jpg",
     "6.jpg"
   ],
-  "aprovado": false
+  "aprovado": false,
+  "issue": 69
 }
